@@ -1,0 +1,21 @@
+{
+  "mcp": {
+    "servers": {
+      "jira": {
+        "type": "remote",
+        "url": "https://mcp.atlassian.com/v2/mcp"
+      },
+      "qase": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@qase/mcp-server"
+        ],
+        "environment": {
+          "QASE_API_TOKEN": "e9bd7ffe145dc8247ebe3c3c3b6559bcbdd175b77068212a27c1c1f760757433"
+        }
+      }
+    }
+  }
+}
