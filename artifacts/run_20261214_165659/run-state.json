@@ -1,0 +1,49 @@
+{
+  "run_id": "run_20261214_165659",
+  "mode": "fresh",
+  "parent_run_id": null,
+  "input_hash": "confluence-1507329-v1",
+  "environment": {
+    "confluence": { "page_id": "1507329", "space_id": "262146", "version": 1 },
+    "jira": { "project_key": "KAN" },
+    "qase": { "project_code": "LK" }
+  },
+  "stages": {
+    "ingestion": "COMPLETED",
+    "requirement_review": "COMPLETED",
+    "task_design": "COMPLETED",
+    "test_design": "COMPLETED",
+    "jira_execution": "COMPLETED",
+    "qase_execution": "COMPLETED",
+    "final": "COMPLETED"
+  },
+  "quality_gates": {
+    "requirement_review_gate": "PASSED",
+    "task_design_gate": "PASSED",
+    "test_design_gate": "PASSED",
+    "jira_gate": "PASSED",
+    "qase_gate": "PASSED",
+    "final_gate": "PASSED"
+  },
+  "artifacts": {
+    "source_requirements": "00-source-requirements.md",
+    "requirement_review": "01-requirement-review.md",
+    "jira_tasks": "02-jira-tasks.md",
+    "test_model": "03-test-model.md",
+    "execution_result": "04-execution-result.md",
+    "summary": "05-summary.md"
+  },
+  "created_entities": {
+    "jira": [],
+    "qase": [76, 77]
+  },
+  "blocked": {
+    "jira_requires_human_decision": ["NFR-09"],
+    "qase_blocked": [
+      "TC-02", "TC-04", "TC-07", "TC-08", "TC-09",
+      "BLK-01", "BLK-02", "BLK-03", "BLK-04", "BLK-05",
+      "BLK-06", "BLK-07", "BLK-08", "BLK-09"
+    ]
+  },
+  "global_status": "PARTIAL"
+}
